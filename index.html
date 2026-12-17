@@ -351,7 +351,6 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;position:relative;z-
       </div>
       <div class="hero-meta">
         <a class="chip" href="mailto:jyothishwar08@gmail.com"><i></i>jyothishwar08@gmail.com</a>
-        <a class="chip" href="tel:+919513196669"><i></i>+91 95131 96669</a>
         <span class="chip"><i></i>Bengaluru, India</span>
         <a class="chip" href="https://github.com/VJyothishwar" target="_blank" rel="noopener"><i></i>GitHub ↗</a>
         <a class="chip" href="https://www.linkedin.com/in/jyothishwar-v" target="_blank" rel="noopener"><i></i>LinkedIn ↗</a>
@@ -395,7 +394,6 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;position:relative;z-
         <div class="fact"><span>College</span><strong>City Engineering College, Bengaluru</strong></div>
         <div class="fact"><span>Batch</span><strong>2022 – 2027</strong></div>
         <div class="fact"><span>Email</span><strong><a href="mailto:jyothishwar08@gmail.com">jyothishwar08@gmail.com</a></strong></div>
-        <div class="fact"><span>Phone</span><strong><a href="tel:+919513196669">+91 95131 96669</a></strong></div>
         <div class="fact"><span>Location</span><strong>Bengaluru, India</strong></div>
       </div>
     </div>
@@ -540,16 +538,14 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;position:relative;z-
     <p>Looking for internship and software opportunities where I can build, learn fast and ship real products. My inbox is open — let's talk.</p>
     <div class="contact-btns">
       <a class="btn btn-green" href="mailto:jyothishwar08@gmail.com">✉ EMAIL ME</a>
-      <a class="btn btn-gold" href="https://wa.me/919513196669" target="_blank" rel="noopener">WHATSAPP</a>
-      <a class="btn btn-ghost" href="tel:+919513196669">☎ +91 95131 96669</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/jyothishwar-v" target="_blank" rel="noopener">LINKEDIN ↗</a>
       <a class="btn btn-ghost" href="https://github.com/VJyothishwar" target="_blank" rel="noopener">GITHUB ↗</a>
       <button class="btn btn-ghost" id="copyEmail" type="button">COPY EMAIL</button>
     </div>
     <form class="contact-form" id="contactForm" novalidate>
       <h3>SEND ME A MESSAGE</h3>
-      <p class="hint">Fill this and tap send — it opens your email or WhatsApp with the message ready to go.</p>
-      <p class="hint" style="font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--mint)">● FORM READY · EMAIL + WHATSAPP API CONNECTED · BACKEND STORAGE CAN BE ADDED</p>
+      <p class="hint">Fill this and tap send — it opens your email with the message ready to go.</p>
+      <p class="hint" style="font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--mint)">● FORM READY · EMAIL CONNECTED · BACKEND STORAGE CAN BE ADDED</p>
       <div class="form-grid">
         <div class="field"><label for="cfName">Your name *</label><input id="cfName" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>
         <div class="field"><label for="cfContact">Your email / phone</label><input id="cfContact" name="contact" type="text" autocomplete="email" placeholder="How can I reply?"></div>
@@ -565,7 +561,6 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;position:relative;z-
       </div>
       <div class="form-actions">
         <button class="btn btn-green" type="submit" data-via="email">✉ SEND VIA EMAIL</button>
-        <button class="btn btn-gold" type="submit" data-via="whatsapp">SEND VIA WHATSAPP</button>
       </div>
     </form>
     <div class="copy-note" id="copyNote" aria-live="polite"></div>
@@ -764,7 +759,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;position:relative;z-
     } else { copyNote.textContent = email.toUpperCase(); }
   });
 
-    /* Contact form -> email / WhatsApp (API-ready payload) */
+    /* Contact form -> email (API-ready payload) */
   var form = document.getElementById("contactForm");
   if(form){
     var via = "email";
@@ -787,10 +782,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;position:relative;z-
       }
       var text = "Hi Venkatesh Jyothishwar, I am " + payload.name + ".\nTopic: " + payload.topic +
         (payload.contact ? "\nReply to: " + payload.contact : "") + "\n\n" + payload.message;
-      if(via === "whatsapp"){
-        window.open("https://wa.me/919513196669?text=" + encodeURIComponent(text), "_blank", "noopener");
-        copyNote.textContent = "OPENING WHATSAPP WITH YOUR MESSAGE ✓";
-      } else {
+      {
         var a = document.createElement("a");
         a.href = "mailto:jyothishwar08@gmail.com?subject=" +
           encodeURIComponent(payload.topic + " — " + payload.name) + "&body=" + encodeURIComponent(text);
